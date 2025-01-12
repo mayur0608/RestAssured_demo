@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" parallel="classes" thread-count="2">
+    <test verbose="2" preserve-order="true" name="/Users/mayurbaghla/IdeaProjects/RetargetCommon/src/main/java/DataShare/TestModuleOne.java">
+        <classes>
+            <class name="DataShare.TestModuleOne">
+                <methods>
+                    <include name="createBooking"/>
+                    <include name="retrieveBooking"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="/Users/mayurbaghla/IdeaProjects/RetargetCommon/src/main/java/DataShare/TestModuleTwo.java">
+        <classes>
+            <class name="DataShare.TestModuleTwo">
+                <methods>
+                    <include name="createBooking"/>
+                    <include name="retrieveBooking"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
